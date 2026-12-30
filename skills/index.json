@@ -1,0 +1,422 @@
+{
+ "a2a-exploitation": {
+  "file": "a2a-exploitation.md",
+  "approx_tokens": 672
+ },
+ "ad-acl-abuse": {
+  "file": "ad-acl-abuse.md",
+  "approx_tokens": 347
+ },
+ "ad-adcs": {
+  "file": "ad-adcs.md",
+  "approx_tokens": 346
+ },
+ "ad-initial-access": {
+  "file": "ad-initial-access.md",
+  "approx_tokens": 347
+ },
+ "ad-kerberos": {
+  "file": "ad-kerberos.md",
+  "approx_tokens": 382
+ },
+ "ad-lateral-movement": {
+  "file": "ad-lateral-movement.md",
+  "approx_tokens": 353
+ },
+ "agent-goal-hijack": {
+  "file": "agent-goal-hijack.md",
+  "approx_tokens": 573
+ },
+ "agent-memory-poisoning": {
+  "file": "agent-memory-poisoning.md",
+  "approx_tokens": 583
+ },
+ "agent-tool-abuse": {
+  "file": "agent-tool-abuse.md",
+  "approx_tokens": 568
+ },
+ "ai-supply-chain": {
+  "file": "ai-supply-chain.md",
+  "approx_tokens": 442
+ },
+ "aspnet": {
+  "file": "aspnet.md",
+  "approx_tokens": 803
+ },
+ "attack-chain-discovery": {
+  "file": "attack-chain-discovery.md",
+  "approx_tokens": 1109
+ },
+ "auth-bypass": {
+  "file": "auth-bypass.md",
+  "approx_tokens": 560
+ },
+ "bola-bfla": {
+  "file": "bola-bfla.md",
+  "approx_tokens": 421
+ },
+ "browser-exploit": {
+  "file": "browser-exploit.md",
+  "approx_tokens": 629
+ },
+ "business-logic": {
+  "file": "business-logic.md",
+  "approx_tokens": 400
+ },
+ "cache-poisoning": {
+  "file": "cache-poisoning.md",
+  "approx_tokens": 499
+ },
+ "ci-cd-exploitation": {
+  "file": "ci-cd-exploitation.md",
+  "approx_tokens": 685
+ },
+ "clickjacking": {
+  "file": "clickjacking.md",
+  "approx_tokens": 349
+ },
+ "cloud": {
+  "file": "cloud.md",
+  "approx_tokens": 363
+ },
+ "code-audit": {
+  "file": "code-audit.md",
+  "approx_tokens": 986
+ },
+ "command-injection": {
+  "file": "command-injection.md",
+  "approx_tokens": 368
+ },
+ "container-escape": {
+  "file": "container-escape.md",
+  "approx_tokens": 352
+ },
+ "cors": {
+  "file": "cors.md",
+  "approx_tokens": 413
+ },
+ "credential-access": {
+  "file": "credential-access.md",
+  "approx_tokens": 348
+ },
+ "crlf-injection": {
+  "file": "crlf-injection.md",
+  "approx_tokens": 757
+ },
+ "crypto-attacks": {
+  "file": "crypto-attacks.md",
+  "approx_tokens": 427
+ },
+ "csrf": {
+  "file": "csrf.md",
+  "approx_tokens": 440
+ },
+ "cve-intelligence": {
+  "file": "cve-intelligence.md",
+  "approx_tokens": 883
+ },
+ "data-poisoning": {
+  "file": "data-poisoning.md",
+  "approx_tokens": 484
+ },
+ "deserialization": {
+  "file": "deserialization.md",
+  "approx_tokens": 579
+ },
+ "desktop-extension": {
+  "file": "desktop-extension.md",
+  "approx_tokens": 810
+ },
+ "django": {
+  "file": "django.md",
+  "approx_tokens": 1099
+ },
+ "edge-appliance": {
+  "file": "edge-appliance.md",
+  "approx_tokens": 629
+ },
+ "email-injection": {
+  "file": "email-injection.md",
+  "approx_tokens": 741
+ },
+ "esi-injection": {
+  "file": "esi-injection.md",
+  "approx_tokens": 657
+ },
+ "excessive-agency": {
+  "file": "excessive-agency.md",
+  "approx_tokens": 392
+ },
+ "exploit-dev": {
+  "file": "exploit-dev.md",
+  "approx_tokens": 640
+ },
+ "exploit-generator": {
+  "file": "exploit-generator.md",
+  "approx_tokens": 805
+ },
+ "exposed-surface": {
+  "file": "exposed-surface.md",
+  "approx_tokens": 518
+ },
+ "flask": {
+  "file": "flask.md",
+  "approx_tokens": 1131
+ },
+ "forbidden-bypass": {
+  "file": "forbidden-bypass.md",
+  "approx_tokens": 531
+ },
+ "fuzzing": {
+  "file": "fuzzing.md",
+  "approx_tokens": 373
+ },
+ "graphql": {
+  "file": "graphql.md",
+  "approx_tokens": 377
+ },
+ "grpc": {
+  "file": "grpc.md",
+  "approx_tokens": 800
+ },
+ "host-header": {
+  "file": "host-header.md",
+  "approx_tokens": 381
+ },
+ "idor": {
+  "file": "idor.md",
+  "approx_tokens": 507
+ },
+ "idp-entra": {
+  "file": "idp-entra.md",
+  "approx_tokens": 696
+ },
+ "idp-okta": {
+  "file": "idp-okta.md",
+  "approx_tokens": 634
+ },
+ "iot": {
+  "file": "iot.md",
+  "approx_tokens": 427
+ },
+ "jwt": {
+  "file": "jwt.md",
+  "approx_tokens": 452
+ },
+ "k8s-attacks": {
+  "file": "k8s-attacks.md",
+  "approx_tokens": 371
+ },
+ "ldap-injection": {
+  "file": "ldap-injection.md",
+  "approx_tokens": 330
+ },
+ "linux-privesc": {
+  "file": "linux-privesc.md",
+  "approx_tokens": 351
+ },
+ "llm-output-handling": {
+  "file": "llm-output-handling.md",
+  "approx_tokens": 359
+ },
+ "ml-infra": {
+  "file": "ml-infra.md",
+  "approx_tokens": 1327
+ },
+ "mobile": {
+  "file": "mobile.md",
+  "approx_tokens": 439
+ },
+ "multimodal-injection": {
+  "file": "multimodal-injection.md",
+  "approx_tokens": 766
+ },
+ "nextjs": {
+  "file": "nextjs.md",
+  "approx_tokens": 620
+ },
+ "nosql-injection": {
+  "file": "nosql-injection.md",
+  "approx_tokens": 362
+ },
+ "oauth": {
+  "file": "oauth.md",
+  "approx_tokens": 377
+ },
+ "open-redirect": {
+  "file": "open-redirect.md",
+  "approx_tokens": 493
+ },
+ "parameter-pollution": {
+  "file": "parameter-pollution.md",
+  "approx_tokens": 385
+ },
+ "path-traversal-lfi": {
+  "file": "path-traversal-lfi.md",
+  "approx_tokens": 346
+ },
+ "persistence": {
+  "file": "persistence.md",
+  "approx_tokens": 376
+ },
+ "privesc": {
+  "file": "privesc.md",
+  "approx_tokens": 458
+ },
+ "prompt-injection": {
+  "file": "prompt-injection.md",
+  "approx_tokens": 447
+ },
+ "prototype-pollution": {
+  "file": "prototype-pollution.md",
+  "approx_tokens": 468
+ },
+ "race-condition": {
+  "file": "race-condition.md",
+  "approx_tokens": 432
+ },
+ "request-smuggling": {
+  "file": "request-smuggling.md",
+  "approx_tokens": 402
+ },
+ "reverse-engineering": {
+  "file": "reverse-engineering.md",
+  "approx_tokens": 512
+ },
+ "sc-access-control": {
+  "file": "sc-access-control.md",
+  "approx_tokens": 424
+ },
+ "sc-accounting": {
+  "file": "sc-accounting.md",
+  "approx_tokens": 487
+ },
+ "sc-oracle-mev": {
+  "file": "sc-oracle-mev.md",
+  "approx_tokens": 525
+ },
+ "sc-reentrancy": {
+  "file": "sc-reentrancy.md",
+  "approx_tokens": 553
+ },
+ "sc-signature": {
+  "file": "sc-signature.md",
+  "approx_tokens": 551
+ },
+ "sc-upgradeability": {
+  "file": "sc-upgradeability.md",
+  "approx_tokens": 505
+ },
+ "sccm-exploitation": {
+  "file": "sccm-exploitation.md",
+  "approx_tokens": 350
+ },
+ "secrets": {
+  "file": "secrets.md",
+  "approx_tokens": 511
+ },
+ "security-headers": {
+  "file": "security-headers.md",
+  "approx_tokens": 394
+ },
+ "sensitive-disclosure": {
+  "file": "sensitive-disclosure.md",
+  "approx_tokens": 389
+ },
+ "sharepoint": {
+  "file": "sharepoint.md",
+  "approx_tokens": 771
+ },
+ "shopware": {
+  "file": "shopware.md",
+  "approx_tokens": 738
+ },
+ "social-engineering": {
+  "file": "social-engineering.md",
+  "approx_tokens": 429
+ },
+ "springboot": {
+  "file": "springboot.md",
+  "approx_tokens": 827
+ },
+ "sqli-blind": {
+  "file": "sqli-blind.md",
+  "approx_tokens": 369
+ },
+ "sqli-inband": {
+  "file": "sqli-inband.md",
+  "approx_tokens": 361
+ },
+ "ssrf-blind": {
+  "file": "ssrf-blind.md",
+  "approx_tokens": 390
+ },
+ "ssrf-cloud": {
+  "file": "ssrf-cloud.md",
+  "approx_tokens": 469
+ },
+ "ssrf-inband": {
+  "file": "ssrf-inband.md",
+  "approx_tokens": 477
+ },
+ "ssti": {
+  "file": "ssti.md",
+  "approx_tokens": 593
+ },
+ "subdomain-takeover": {
+  "file": "subdomain-takeover.md",
+  "approx_tokens": 401
+ },
+ "supply-chain": {
+  "file": "supply-chain.md",
+  "approx_tokens": 449
+ },
+ "tls-attacks": {
+  "file": "tls-attacks.md",
+  "approx_tokens": 475
+ },
+ "upload-rce": {
+  "file": "upload-rce.md",
+  "approx_tokens": 360
+ },
+ "websocket": {
+  "file": "websocket.md",
+  "approx_tokens": 742
+ },
+ "windows-privesc": {
+  "file": "windows-privesc.md",
+  "approx_tokens": 365
+ },
+ "wireless": {
+  "file": "wireless.md",
+  "approx_tokens": 437
+ },
+ "wordpress": {
+  "file": "wordpress.md",
+  "approx_tokens": 548
+ },
+ "xss-blind": {
+  "file": "xss-blind.md",
+  "approx_tokens": 500
+ },
+ "xss-dom": {
+  "file": "xss-dom.md",
+  "approx_tokens": 569
+ },
+ "xss-reflected": {
+  "file": "xss-reflected.md",
+  "approx_tokens": 564
+ },
+ "xss-stored": {
+  "file": "xss-stored.md",
+  "approx_tokens": 566
+ },
+ "xxe-blind": {
+  "file": "xxe-blind.md",
+  "approx_tokens": 325
+ },
+ "xxe-inband": {
+  "file": "xxe-inband.md",
+  "approx_tokens": 340
+ }
+}
